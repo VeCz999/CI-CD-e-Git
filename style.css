@@ -1,0 +1,386 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #292929;
+    line-height: 1.7;
+}
+
+.container {
+    width: 82%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* MENU */
+
+header {
+    background: #171717;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
+
+nav h2 {
+    color: white;
+    font-size: 24px;
+}
+
+nav h2 span {
+    color: #e05252;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: #dddddd;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e05252;
+}
+
+/* CAPA */
+
+.hero {
+    background: #202020;
+    color: white;
+    padding: 110px 0;
+}
+
+.tag {
+    display: inline-block;
+    color: #ff8585;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #cccccc;
+    max-width: 620px;
+    font-size: 17px;
+}
+
+.botao {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 25px;
+    background: #c0392b;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #e05252;
+}
+
+/* SEÇÕES */
+
+.secao {
+    padding: 80px 0;
+}
+
+.fundo {
+    background: #f3f3f3;
+}
+
+.subtitulo {
+    display: block;
+    color: #b83232;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.secao h2,
+.conclusao h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.secao > .container > p,
+.secao.container > p {
+    max-width: 850px;
+    color: #606060;
+    margin-bottom: 18px;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e2e2e2;
+    border-radius: 6px;
+    padding: 28px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #c0392b;
+}
+
+.card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #666666;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.numero {
+    display: inline-block;
+    color: #b83232;
+    background: #f9e5e5;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* PIPELINE */
+
+.pipeline {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.etapa {
+    border-top: 3px solid #c0392b;
+    background: #f4f4f4;
+    padding: 20px 15px;
+}
+
+.etapa strong {
+    color: #b83232;
+    font-size: 22px;
+}
+
+.etapa h3 {
+    margin: 10px 0;
+    font-size: 17px;
+}
+
+.etapa p {
+    color: #666666;
+    font-size: 13px;
+}
+
+/* COMANDOS */
+
+.comandos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.comando {
+    background: #222222;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.comando code {
+    color: #ff8585;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.comando p {
+    color: #cccccc;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* LISTA */
+
+.titulo-lista {
+    margin-top: 35px;
+    margin-bottom: 15px;
+}
+
+.lista {
+    padding-left: 25px;
+    color: #555555;
+}
+
+.lista li {
+    margin-bottom: 10px;
+}
+
+/* REFERÊNCIAS */
+
+.referencias {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.referencia {
+    padding: 25px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    background: #fafafa;
+}
+
+.referencia h3 {
+    margin-bottom: 10px;
+}
+
+.referencia p {
+    color: #666666;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.referencia a {
+    color: #b83232;
+    font-weight: bold;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.referencia a:hover {
+    text-decoration: underline;
+}
+
+/* CONCLUSÃO */
+
+.conclusao {
+    background: #202020;
+    color: white;
+    text-align: center;
+    padding: 75px 0;
+}
+
+.conclusao p {
+    max-width: 800px;
+    margin: auto;
+    color: #cccccc;
+}
+
+.conclusao .subtitulo {
+    color: #ff8585;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #171717;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+}
+
+/* CELULAR E TABLET */
+
+@media (max-width: 850px) {
+
+    .container {
+        width: 90%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .pipeline {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .hero {
+        padding: 75px 0;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .secao {
+        padding: 55px 0;
+    }
+
+    .secao h2,
+    .conclusao h2 {
+        font-size: 26px;
+    }
+
+    .cards,
+    .comandos,
+    .referencias,
+    .pipeline {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+}
